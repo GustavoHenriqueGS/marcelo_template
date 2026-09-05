@@ -1,0 +1,110 @@
+<html lang="pt-br">
+    <head>
+        <title>login do aluno</title>
+        <meta charset="UTF-8">  
+    </head>
+    <body>
+        <h1>Login</h1>
+
+            <h1>    Portal do aluno</h1>
+            <p>Bem-vindo ao portal do aluno! Por favor, faça login para acessar suas informações acadêmicas.</p>
+            <img src="logo.jpg" alt="Logo da UNIFIO" width="200"><br><br>
+        <div id="area-login">
+            <form action="arquivo.php" method="post">
+                    <label>Username:</label>
+                    <input type="text" id="username" name="username"><br><br>
+                    <label>Password:</label>
+                    <input type="password" id="password" name="password"><br><br>
+                    <input type="submit" value="Login">
+            </form>
+        </div>
+
+        <style> 
+            :root {
+                --navy: #102a43;
+                --blue: #1677ff;
+                --cyan: #18b6b2;
+                --coral: #ff6b5f;
+                --ink: #17324d;
+                --muted: #627d98;
+                --surface: #ffffff;
+                --line: #d9e2ec;
+            }
+
+            body {
+                font-family: "Trebuchet MS", sans-serif;
+                color: var(--ink);
+                background: linear-gradient(135deg, #e8f1ff 0%, #f7fbff 52%, #e5faf7 100%);
+                text-align: center;
+                margin: 0;
+                padding: 56px 20px;
+                min-height: 100vh;
+                box-sizing: border-box;
+            }
+
+            h1 {
+                color: var(--navy);
+                margin: 0 0 12px;
+                letter-spacing: 0;
+            }
+
+            p {
+                color: var(--muted);
+                max-width: 540px;
+                margin: 0 auto 24px;
+                line-height: 1.6;
+            }
+
+            #area-login {
+                background-color: var(--surface);
+                padding: 28px;
+                border-radius: 12px;
+                border: 1px solid rgba(22, 119, 255, 0.12);
+                box-shadow: 0 18px 45px rgba(16, 42, 67, 0.14);
+                display: inline-block;
+                min-width: min(280px, 80vw);
+            }
+
+            label {
+                display: block;
+                margin-bottom: 5px;
+                color: var(--navy);
+                font-weight: bold;
+                text-align: left;
+            }
+
+            input[type="text"],
+            input[type="password"] {
+                width: 100%;
+                box-sizing: border-box;
+                padding: 8px;
+                margin-bottom: 10px;
+                border: 1px solid var(--line);
+                border-radius: 7px;
+                color: var(--ink);
+                background-color: #f8fbff;
+            }
+
+            input[type="text"]:focus,
+            input[type="password"]:focus {
+                outline: 3px solid rgba(24, 182, 178, 0.2);
+                border-color: var(--cyan);
+            }
+
+            input[type="submit"] {
+                background-color: var(--blue);
+                color: white;
+                padding: 10px 20px;
+                border: none;
+                border-radius: 7px;
+                cursor: pointer;
+                font-weight: bold;
+            }
+
+            input[type="submit"]:hover {
+                background-color: var(--coral);
+            }
+        </style>
+
+    </body>
+</html>
